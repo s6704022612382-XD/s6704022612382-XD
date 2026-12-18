@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing animation header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=300&size=22&duration=3000&pause=1000&color=E2E8F0&center=true&vCenter=true&width=500&lines=hi%2C+i'm+THANAWIT-SRIPROM.;Web+And+Python+Dev.;pixel-perfect+or+nothing.;crafting+interfaces+with+intent.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=300&size=22&duration=3000&pause=1000&color=E2E8F0&center=true&vCenter=true&width=500&lines=Hello%2C+i'm+THANAWIT-SRIPROM.;Web+And+Python+Dev.;pixel-perfect+or+nothing.;crafting+interfaces+with+intent.)](https://git.io/typing-svg)
 
 </div>
 
